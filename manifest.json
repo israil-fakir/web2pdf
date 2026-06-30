@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Web2PDF - Convert Pages to PDF",
+  "version": "1.0.0",
+  "description": "Seamlessly convert any web page to a high-quality PDF document.",
+  "permissions": [
+    "activeTab",
+    "debugger",
+    "downloads",
+    "storage",
+    "unlimitedStorage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Convert to PDF"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
